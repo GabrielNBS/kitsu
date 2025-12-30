@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0B0B0F;
+  --color-surface: #111118;
+  --color-surface-2: #161622;
+  --color-border: rgba(245,245,247,0.12);
+
+  --color-text: #F5F5F7;
+  --color-text-muted: rgba(245,245,247,0.72);
+  --color-text-subtle: rgba(245,245,247,0.55);
+
+  --color-cta: #FF2A2A;
+  --color-accent: #7C3AED;
+  --color-link: #22D3EE;
+
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --border-width-hairline: 1px;
+  --border-width: 1px;
+  --border-width-strong: 2px;
+
+  --shadow-xs: 0 1px 8px rgba(0,0,0,0.22);
+  --shadow-sm: 0 6px 18px rgba(0,0,0,0.35);
+  --shadow-md: 0 12px 30px rgba(0,0,0,0.45);
+  --shadow-lg: 0 22px 55px rgba(0,0,0,0.55);
+
+  --shadow-glow-cta: 0 0 0 1px rgba(255,42,42,0.55), 0 0 28px rgba(255,42,42,0.35);
+  --shadow-glow-accent: 0 0 0 1px rgba(124,58,237,0.55), 0 0 28px rgba(124,58,237,0.35);
+
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+  --spacing-24: 6rem;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 240ms;
+}
+
+
+[data-theme="light"] {
+  --color-background: #FAFAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F3F4F6;
+  --color-border: rgba(17,17,24,0.12);
+
+  --color-text: #0B0B0F;
+  --color-text-muted: rgba(11,11,15,0.72);
+  --color-text-subtle: rgba(11,11,15,0.55);
+
+  --color-cta: #FF2A2A;
+  --color-accent: #7C3AED;
+  --color-link: #0891B2;
+
+  --shadow-xs: 0 1px 10px rgba(10,10,20,0.08);
+  --shadow-sm: 0 6px 18px rgba(10,10,20,0.10);
+  --shadow-md: 0 12px 30px rgba(10,10,20,0.12);
+  --shadow-lg: 0 22px 55px rgba(10,10,20,0.14);
+
+  --shadow-glow-cta: 0 0 0 1px rgba(255,42,42,0.35), 0 0 26px rgba(255,42,42,0.22);
+  --shadow-glow-accent: 0 0 0 1px rgba(124,58,237,0.35), 0 0 26px rgba(124,58,237,0.22);
+}
