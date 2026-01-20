@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand */
+  --color-kitsu-black: #0B0B0F;
+  --color-kitsu-white: #F5F5F7;
+  --color-kitsu-red:   #FF2A2A;
+  --color-kitsu-purple:#7C3AED;
+
+  /* Neutrals */
+  --color-kitsu-gray-1: #111827;
+  --color-kitsu-gray-2: #9CA3AF;
+
+  /* Radius / shadow */
+  --radius-kitsu: 12px;
+  --shadow-kitsu: 0 10px 30px rgba(0,0,0,.45);
+}
+
+html, body {
+  background: var(--color-kitsu-black);
+  color: var(--color-kitsu-white);
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+}

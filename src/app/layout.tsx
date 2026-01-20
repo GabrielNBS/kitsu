@@ -1,5 +1,11 @@
-import "./theme.css"
+import type { Metadata } from "next";
+import "./globals.css";
+import QueryProvider from "@/ui/providers/QueryProvider";
 
+export const metadata: Metadata = {
+  title: "Kitsu",
+  description: "Anime discovery app",
+};
 
 export default function RootLayout({
   children,
@@ -7,11 +13,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html data-theme="dark" lang="en">
-      <body
-        className={`antialiased`}
-      >
-        {children}
+    <html lang="en">
+      <body className="antialiased">
+        <QueryProvider>
+          {children}
+        </QueryProvider>
       </body>
     </html>
   );
